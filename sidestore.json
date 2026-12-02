@@ -7,6 +7,15 @@
       "bundleIdentifier": "com.whilecode.cliproam",
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "0.3.1",
+          "date": "2026-12-02T03:06:32Z",
+          "localizedDescription": "### App\n\n#### 通用\n\n##### 新增\n\n- 原生 App 支持免登录局域网传输，从登录页或登录后的应用导航进入。可自动发现附近设备或手动输入 IPv4 地址和端口，通过 HTTPS 直接收发文本和文件。接收方逐次确认，关闭接收后仍可发送\n- 按设备保存本机收发记录，支持离线查看、加载更早的消息和未读提醒。可查看及复制文本全文、另存收到的文本和文件，也可删除本机消息\n- 支持选择多个文件发送，显示传输进度及拒绝、取消、超时和失败状态。双方均可取消正在传输的文件，桌面端还可拖入文件发送，并打开已完成文件的所在目录\n\n##### 修复\n\n- 应用显示本版本更新说明时即记录已展示状态，避免直接退出后在下次启动时重复弹出\n\n#### 移动端\n\n##### 变更\n\n- 优化 Android 与 iOS 便签小组件，缩小标题与内容间距。小尺寸集中展示一条便签，保留正文换行，支持图片缩略图，并移除「无更多文本」占位提示",
+          "downloadURL": "https://github.com/while-coder/ClipRoam/releases/download/v0.3.1/ClipRoam_0.3.1_ios_unsigned.ipa",
+          "size": 11147694,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "0.3.0",
           "date": "2026-11-16T02:55:53Z",
@@ -63,7 +72,7 @@
         "privacy": {
           "NSCameraUsageDescription": "ClipRoam uses the camera to take photos or record videos you choose to upload.",
           "NSMicrophoneUsageDescription": "ClipRoam uses the microphone to record audio in videos you choose to upload.",
-          "NSLocalNetworkUsageDescription": "ClipRoam needs access to your local network to connect to your clipboard sync server."
+          "NSLocalNetworkUsageDescription": "ClipRoam uses your local network to discover nearby devices, transfer files directly, and connect to your sync server."
         }
       }
     },
