@@ -80,6 +80,15 @@
       "bundleIdentifier": "com.whilecode.sterm",
       "versions": [
         {
+          "version": "0.3.8",
+          "buildVersion": "0.3.8",
+          "date": "2026-12-09T10:34:37Z",
+          "localizedDescription": "### 新增\n\n- FTP、WebDAV、OSS 和 S3 支持多选文件和文件夹后批量下载。桌面端可用 Ctrl / ⌘ 或 Shift 多选，触屏端可开启多选模式。只需选择一次本地保存目录，各项目独立入队，遇到同名目标时保留本地项目并继续下载其他项目。\n- SSH 连接新增终端关键字高亮设置。每行可填写一个关键字或短语，终端输出匹配时忽略大小写。\n\n### 优化\n\n- FTP 接入与 WebDAV、OSS 和 S3 共用的文件浏览器，支持目录树、可编辑地址栏、文件名筛选、排序和隐藏项切换。连接后从服务器返回的初始目录开始浏览。\n\n### 修复\n\n- 修复发布版 SSH 终端无法正确回应模式查询的问题，恢复 vi 等交互式程序的正常显示。\n- 修复 SFTP 任务在下载完成、上传尚未开始时取消，仍可能继续上传的问题。取消后会释放传输队列名额，后续任务可继续执行。\n\n### 移除\n\n- 移除向多个 SSH 终端同时发送键盘输入的广播功能。",
+          "downloadURL": "https://github.com/while-coder/sterm/releases/download/v0.3.8/STerm_0.3.8_ios_unsigned.ipa",
+          "size": 9270462,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.3.7",
           "buildVersion": "0.3.7",
           "date": "2026-11-27T02:46:06Z",
