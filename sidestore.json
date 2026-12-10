@@ -7,6 +7,15 @@
       "bundleIdentifier": "com.whilecode.cliproam",
       "versions": [
         {
+          "version": "0.3.2",
+          "buildVersion": "0.3.2",
+          "date": "2026-12-10T04:12:31Z",
+          "localizedDescription": "### App\n\n#### 通用\n\n##### 变更\n\n- 历史、收藏和便签列表的内容摘要统一为单行显示，超出宽度时以省略号截断\n- 调整设备列表布局，对齐品牌、型号、系统／浏览器和应用版本，缺失信息显示为「未知」\n\n#### 桌面端\n\n##### 新增\n\n- 快速粘贴窗口新增「历史」「收藏」「便签」三个标签，可用鼠标或键盘切换，并直接粘贴所选内容\n\n#### 移动端\n\n##### 变更\n\n- Android 和 iOS 的主屏幕便签小组件统一使用中文名称「随心贴」\n\n#### Android\n\n##### 变更\n\n- 便签小组件的最小调整高度从 120 dp 降至 75 dp，标题和状态文字过长时以省略号截断\n\n##### 修复\n\n- 修复短信自动同步因请求缺少请求体而无法获取上传凭证的问题\n\n#### iOS\n\n##### 新增\n\n- iOS 27 及以上新增「同步通知到 ClipRoam」快捷指令动作。可在系统「通知」自动化中选择来源 App，按标题或正文筛选，将匹配通知的标题、副标题或正文同步到同账号设备的剪贴板历史\n\n##### 变更\n\n- 快捷指令设置新增「打开系统快捷指令」入口，并按系统版本提供短信自动同步配置指引。iOS 27 及以上在应用配置了有效的 iCloud 模板链接时显示「快速添加短信自动同步」",
+          "downloadURL": "https://github.com/while-coder/ClipRoam/releases/download/v0.3.2/ClipRoam_0.3.2_ios_unsigned.ipa",
+          "size": 11154120,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.3.1",
           "buildVersion": "0.3.1",
           "date": "2026-12-02T03:06:32Z",
