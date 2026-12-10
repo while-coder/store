@@ -89,6 +89,15 @@
       "bundleIdentifier": "com.whilecode.sterm",
       "versions": [
         {
+          "version": "0.3.9",
+          "buildVersion": "0.3.9",
+          "date": "2026-12-10T04:39:04Z",
+          "localizedDescription": "### 新增\n\n- SFTP 上传文件或文件夹时，遇到远端同名文件可选择覆盖、跳过或取消。覆盖和跳过可应用到本次上传中剩余的同类冲突。\n\n### 优化\n\n- SFTP、FTP、WebDAV、OSS 和 S3 的文件浏览器会记住各已保存连接上次打开的目录，并在本机保留文件排序和隐藏项显示偏好。SFTP 开启跟随终端目录时优先打开终端当前目录。\n- 桌面端连接侧栏采用紧凑布局，收藏和连接分组可折叠并记住展开状态。搜索时自动展开匹配分组，无匹配时显示提示。\n- SFTP 下载先写入临时文件，传输成功后才替换目标文件。取消或失败时保留已有的本地文件。\n\n### 修复\n\n- 修复 SFTP 文件列表在窗口失焦、指针操作中断或列表变化后可能残留框选状态的问题。\n\n### 移除\n\n- 移除 SFTP 断点续传设置。重试时从头传输当前文件。\n- 移除 AI 本机目录的预先授权设置。Pro 用户可通过本机绝对路径让助手列出目录或执行 SFTP 上传和下载，传输确认仍由自动批准设置控制。",
+          "downloadURL": "https://github.com/while-coder/sterm/releases/download/v0.3.9/STerm_0.3.9_ios_unsigned.ipa",
+          "size": 9263050,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.3.8",
           "buildVersion": "0.3.8",
           "date": "2026-12-09T10:34:37Z",
