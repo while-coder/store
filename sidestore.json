@@ -89,6 +89,15 @@
       "bundleIdentifier": "com.whilecode.sterm",
       "versions": [
         {
+          "version": "0.4.1",
+          "buildVersion": "0.4.1",
+          "date": "2026-12-23T06:34:46Z",
+          "localizedDescription": "### 新增\n\n- AI 助手支持本机语音转写。可持续听写到输入框，也可在说话停顿时自动发送。桌面端首次使用需下载约 60 MB 的语音模型，iOS 和 Android 使用设备端语音识别。\n- Pro 用户可在 RDP、VNC 和 ARD 工具栏通过语音向 AI 下达当前桌面的操作指令。停顿后自动提交，可从工具栏停止 AI。\n- AI 处理请求期间可发送补充指令，中止当前回复并在同一对话中继续。\n- 可让 AI 批量尝试已保存的 SSH 连接，并查看连接进度和失败原因。\n\n### 优化\n\n- 删除已保存的连接前会显示连接名称并要求确认。\n- AI 可替换远程桌面输入框中的文字。停止 AI 后，尚未发送到远程桌面的键鼠操作会被取消。\n- AI 远程桌面操作的自动批准默认开启，可在设置中关闭。",
+          "downloadURL": "https://github.com/while-coder/sterm/releases/download/v0.4.1/STerm_0.4.1_ios_unsigned.ipa",
+          "size": 9500351,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "0.4.0",
           "date": "2026-12-17T15:35:51Z",
